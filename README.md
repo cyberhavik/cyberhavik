@@ -156,6 +156,14 @@ Dossier     : https://ieeexplore.ieee.org/document/11386307
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyberhavik/cyberhavik/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyberhavik/cyberhavik/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/cyberhavik/cyberhavik/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake eating squares on the GitHub contribution graph">
+</picture>
+
+<br/><br/>
+
 <img src="https://raw.githubusercontent.com/Astro-Saurav/Astro-Saurav/main/assets/radar-scan.svg" width="100%" alt="SOC Telemetry & Real-Time IDS Monitoring"/>
 
 <br/><br/>
