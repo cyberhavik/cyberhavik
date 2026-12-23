@@ -1,50 +1,34 @@
 <img src="assets/hex-grid-banner.svg" width="100%" alt="Saurav Kumar, @cyberhavik">
 
-I’m a BCA student who likes tuning a terminal until it fits the way I work. I build Linux desktop tools, developer utilities, and security projects.
+## 👋 About me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-112132?style=flat-square&logoColor=70FFB9)](https://www.linkedin.com/in/saurav-kumar-astro)
+I’m **Saurav Kumar**, a BCA student who builds Linux tools and full-stack apps with an interest in application security. I like making everyday developer workflows easier, from setting up a terminal to installing software across Linux distributions.
+
+I also help organize application security meetups and workshops with **DCG Gurugram**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-112132?style=flat-square)](https://www.linkedin.com/in/saurav-kumar-astro)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-112132?style=flat-square&logo=ieee&logoColor=54D7FF)](https://ieeexplore.ieee.org/document/11386307)
 
-## ⚡ Projects worth opening
+## ⚡ What I’ve built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/cyberhavik/universal-linux-app-installer">
-        <img src="assets/showcase-uapp.webp" width="100%" alt="Universal Linux App Installer with a drag-and-drop area and package format badges">
-      </a>
-      <h3><a href="https://github.com/cyberhavik/universal-linux-app-installer">Universal Linux App Installer</a></h3>
-      <p>Drop a DEB, RPM, or AppImage into the same window. A native C and GTK app for installing and managing Linux software.</p>
-      <a href="https://github.com/cyberhavik/universal-linux-app-installer/releases/latest"><img src="https://img.shields.io/github/v/release/cyberhavik/universal-linux-app-installer?style=flat-square&amp;label=download&amp;color=23805b" alt="Download Universal Linux App Installer"></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/cyberhavik/HavikShell">
-        <img src="assets/showcase-havikshell.webp" width="100%" alt="HavikShell setup showing Default, Custom, and Developer Personal Config options">
-      </a>
-      <h3><a href="https://github.com/cyberhavik/HavikShell">HavikShell</a></h3>
-      <p>Give Bash or Zsh fuzzy command search, faster directory jumps, and a prompt with Git context. Try the portable setup on Linux.</p>
-      <a href="https://github.com/cyberhavik/HavikShell/releases/latest"><img src="https://img.shields.io/github/v/release/cyberhavik/HavikShell?style=flat-square&amp;label=download&amp;color=126c9a" alt="Download HavikShell"></a>
-    </td>
-  </tr>
-</table>
+| Project | What it does |
+| --- | --- |
+| [Universal Linux App Installer](https://github.com/cyberhavik/universal-linux-app-installer) | A native C and GTK app for installing Linux packages from one window. |
+| [HavikShell](https://github.com/cyberhavik/HavikShell) | Portable Bash, Zsh, and Ptyxis setup with fuzzy command search and faster directory navigation. |
+| [SMEH News](https://github.com/cyberhavik/SMEH_NEWS) | A full-stack newsroom CMS with editorial workflows, access controls, and audit logs. |
+| [KnoxGuard](https://github.com/cyberhavik/Knoxguard) | A Python desktop project for checking suspicious URLs. |
+| [Defendrix](https://github.com/cyberhavik/Defendrix) | An application security testing project for web apps and APIs. |
+| [AssistAI](https://github.com/cyberhavik/AssistAI) | A voice and vision assistant designed for people with low vision. |
 
-**Also building**
-
-[**Sofia**](https://github.com/cyberhavik/sofia) brings GitHub and Docker into a keyboard-driven terminal app.
-
-[**SMEH News**](https://github.com/cyberhavik/SMEH_NEWS) gives editors a dashboard to manage stories, media, and publishing roles.
+**Tools I work with** · C · Python · Bash · TypeScript · React · GTK · Docker
 
 ## 🏆 Research and awards
 
-### Peer-reviewed research
+- **IEEE Xplore, 2026** · Co-authored *AI-Driven Techniques for Web Search Vulnerability Identification* with Alan Jolly John and Sarthak Dubey. The work explores machine learning for classifying structural flaws in web search backends. [Read the paper](https://ieeexplore.ieee.org/document/11386307)
+- **Competition highlights** · First place at **INTRUSIONX 2025** and **Hacksplash 1.0**.
 
-**AI-Driven Techniques for Web Search Vulnerability Identification**
-
-IEEE Xplore, 2026 · Alan Jolly John, Sarthak Dubey, and Saurav Kumar
-
-We built machine-learning models to test and categorize structural flaws in web search backends. [Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11386307)
-
-### CTFs and hackathons
+<details>
+<summary>Full competition record</summary>
 
 | Year | Engagement & Competition Details | Classification | Outcome |
 | :---: | :--- | :---: | :---: |
@@ -54,6 +38,8 @@ We built machine-learning models to test and categorize structural flaws in web 
 | **2024** | **CyCog CTF** (Capture The Flag Security Competition) | `Rank #8` | 🏅 **TOP 10** |
 | **2023** | **CyberHavoc CTF** (National Cybersecurity Tournament) | `Rank 170 / 1500+` | 🏅 **TOP 11%** |
 | **2023** | **Tech Trover Debugging** (Code & Algorithmic Debugging) | `Rank #3` | 🥉 **3RD PLACE** |
+
+</details>
 
 ## 🐍 Activity
 
