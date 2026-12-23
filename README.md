@@ -1,6 +1,6 @@
 <img src="assets/hex-grid-banner.svg" width="100%" alt="Saurav Kumar, @cyberhavik">
 
-I’m a BCA student building Linux desktop tools, developer utilities, and security projects.
+I’m a BCA student who likes tuning a terminal until it fits the way I work. I build Linux desktop tools, developer utilities, and security projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-112132?style=flat-square&logoColor=70FFB9)](https://www.linkedin.com/in/saurav-kumar-astro)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-112132?style=flat-square&logo=ieee&logoColor=54D7FF)](https://ieeexplore.ieee.org/document/11386307)
@@ -13,11 +13,32 @@ I’m a BCA student building Linux desktop tools, developer utilities, and secur
 
 **Tools I work with:** C, Python, Bash, TypeScript, React, GTK, and Docker.
 
+## 🛠️ For engineers who like to customize their tools
+
+- **Tune your terminal.** Choose which Bash or Zsh features to enable, preview Ptyxis color palettes, and use fuzzy search to find commands. [HavikShell setup guide](https://github.com/cyberhavik/HavikShell/blob/main/docs/installation.md) · [Theme guide](https://github.com/cyberhavik/HavikShell/blob/main/docs/themes.md)
+- **Bring GitHub and Docker into your terminal.** Explore Sofia’s keyboard-driven menus for repository and container tasks. [Sofia installation guide](https://github.com/cyberhavik/sofia/blob/main/INSTALL.md)
+- **Build a native desktop tool.** Explore how the Universal Linux App Installer connects a C and GTK interface to Linux packaging workflows. [Read the source](https://github.com/cyberhavik/universal-linux-app-installer/tree/main/src)
+
 ## 🏆 Research and awards
 
-- Co-authored *AI-Driven Techniques for Web Search Vulnerability Identification*. [IEEE Xplore](https://ieeexplore.ieee.org/document/11386307)
-- **INTRUSIONX** — First place in the 2025 cybersecurity tournament.
-- **Hacksplash** — First place in the 2023 software engineering hackathon.
+### Peer-reviewed research
+
+**AI-Driven Techniques for Web Search Vulnerability Identification**
+
+IEEE Xplore, 2026 · Alan Jolly John, Sarthak Dubey, and Saurav Kumar
+
+We built machine-learning models to test and categorize structural flaws in web search backends. [Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11386307)
+
+### CTFs and hackathons
+
+| Year | Engagement & Competition Details | Classification | Outcome |
+| :---: | :--- | :---: | :---: |
+| **2025** | **INTRUSIONX** (Offensive Security & VAPT Tournament) | `Rank #1` | 🥇 **WINNER** |
+| **2024** | **Avinya Tech Fest**, IIT Guwahati (National Hackathon) | `National Finalist` | 🎖️ **FINALIST** |
+| **2023** | **Hacksplash 1.0** (Software Engineering & Innovation) | `Rank #1` | 🥇 **WINNER** |
+| **2024** | **CyCog CTF** (Capture The Flag Security Competition) | `Rank #8` | 🏅 **TOP 10** |
+| **2023** | **CyberHavoc CTF** (National Cybersecurity Tournament) | `Rank 170 / 1500+` | 🏅 **TOP 11%** |
+| **2023** | **Tech Trover Debugging** (Code & Algorithmic Debugging) | `Rank #3` | 🥉 **3RD PLACE** |
 
 ## 🐍 Activity
 
