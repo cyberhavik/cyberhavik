@@ -5,19 +5,34 @@ I’m a BCA student who likes tuning a terminal until it fits the way I work. I 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-112132?style=flat-square&logoColor=70FFB9)](https://www.linkedin.com/in/saurav-kumar-astro)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-112132?style=flat-square&logo=ieee&logoColor=54D7FF)](https://ieeexplore.ieee.org/document/11386307)
 
-## ⚡ Featured projects
+## ⚡ Projects worth opening
 
-- **Universal Linux App Installer** — A native C and GTK app that brings drag-and-drop installation for several Linux package formats into one window. [![Latest universal-linux-app-installer release](https://img.shields.io/github/v/release/cyberhavik/universal-linux-app-installer?style=flat-square&label=latest&color=23805b)](https://github.com/cyberhavik/universal-linux-app-installer/releases/latest)
-- **HavikShell** — A terminal setup kit for Bash, Zsh, and Ptyxis with fuzzy command search and a portable installer. [![Latest HavikShell release](https://img.shields.io/github/v/release/cyberhavik/HavikShell?style=flat-square&label=latest&color=126c9a)](https://github.com/cyberhavik/HavikShell/releases/latest)
-- **SMEH News** — A full-stack news CMS with an editorial dashboard, role-based access, and audit logging. [Repository](https://github.com/cyberhavik/SMEH_NEWS)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/cyberhavik/universal-linux-app-installer">
+        <img src="assets/showcase-uapp.webp" width="100%" alt="Universal Linux App Installer with a drag-and-drop area and package format badges">
+      </a>
+      <h3><a href="https://github.com/cyberhavik/universal-linux-app-installer">Universal Linux App Installer</a></h3>
+      <p>Drop a DEB, RPM, or AppImage into the same window. A native C and GTK app for installing and managing Linux software.</p>
+      <a href="https://github.com/cyberhavik/universal-linux-app-installer/releases/latest"><img src="https://img.shields.io/github/v/release/cyberhavik/universal-linux-app-installer?style=flat-square&amp;label=download&amp;color=23805b" alt="Download Universal Linux App Installer"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/cyberhavik/HavikShell">
+        <img src="assets/showcase-havikshell.webp" width="100%" alt="HavikShell setup showing Default, Custom, and Developer Personal Config options">
+      </a>
+      <h3><a href="https://github.com/cyberhavik/HavikShell">HavikShell</a></h3>
+      <p>Give Bash or Zsh fuzzy command search, faster directory jumps, and a prompt with Git context. Try the portable setup on Linux.</p>
+      <a href="https://github.com/cyberhavik/HavikShell/releases/latest"><img src="https://img.shields.io/github/v/release/cyberhavik/HavikShell?style=flat-square&amp;label=download&amp;color=126c9a" alt="Download HavikShell"></a>
+    </td>
+  </tr>
+</table>
 
-**Tools I work with:** C, Python, Bash, TypeScript, React, GTK, and Docker.
+**Also building**
 
-## 🛠️ For engineers who like to customize their tools
+[**Sofia**](https://github.com/cyberhavik/sofia) brings GitHub and Docker into a keyboard-driven terminal app.
 
-- **Tune your terminal.** Choose which Bash or Zsh features to enable, preview Ptyxis color palettes, and use fuzzy search to find commands. [HavikShell setup guide](https://github.com/cyberhavik/HavikShell/blob/main/docs/installation.md) · [Theme guide](https://github.com/cyberhavik/HavikShell/blob/main/docs/themes.md)
-- **Bring GitHub and Docker into your terminal.** Explore Sofia’s keyboard-driven menus for repository and container tasks. [Sofia installation guide](https://github.com/cyberhavik/sofia/blob/main/INSTALL.md)
-- **Build a native desktop tool.** Explore how the Universal Linux App Installer connects a C and GTK interface to Linux packaging workflows. [Read the source](https://github.com/cyberhavik/universal-linux-app-installer/tree/main/src)
+[**SMEH News**](https://github.com/cyberhavik/SMEH_NEWS) gives editors a dashboard to manage stories, media, and publishing roles.
 
 ## 🏆 Research and awards
 
