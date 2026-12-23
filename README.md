@@ -2,9 +2,11 @@
 
 I’m a BCA student building Linux desktop tools, developer utilities, and security projects.
 
-[Portfolio](https://astro-saurav.xyz) · [LinkedIn](https://www.linkedin.com/in/saurav-kumar-astro) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11386307)
+[![Portfolio](https://img.shields.io/badge/Portfolio-112132?style=flat-square&logo=firefox&logoColor=70FFB9)](https://astro-saurav.xyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-112132?style=flat-square&logoColor=70FFB9)](https://www.linkedin.com/in/saurav-kumar-astro)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-112132?style=flat-square&logo=ieee&logoColor=54D7FF)](https://ieeexplore.ieee.org/document/11386307)
 
-## Featured projects
+## ⚡ Featured projects
 
 - **Universal Linux App Installer** — A native C and GTK app that brings drag-and-drop installation for several Linux package formats into one window. [Source and downloads](https://github.com/cyberhavik/universal-linux-app-installer/releases/latest)
 - **HavikShell** — A terminal setup kit for Bash, Zsh, and Ptyxis with fuzzy command search and a portable installer. [Source and downloads](https://github.com/cyberhavik/HavikShell/releases/latest)
@@ -12,13 +14,13 @@ I’m a BCA student building Linux desktop tools, developer utilities, and secur
 
 **Tools I work with:** C, Python, Bash, TypeScript, React, GTK, and Docker.
 
-## Research and awards
+## 🏆 Research and awards
 
 - Co-authored *AI-Driven Techniques for Web Search Vulnerability Identification*. [IEEE Xplore](https://ieeexplore.ieee.org/document/11386307)
 - **INTRUSIONX** — First place in the 2025 cybersecurity tournament.
 - **Hacksplash** — First place in the 2023 software engineering hackathon.
 
-## Activity
+## 🐍 Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyberhavik/cyberhavik/output/github-contribution-grid-snake-dark.svg">

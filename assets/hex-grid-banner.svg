@@ -1,25 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-labelledby="title">
   <title id="title">Saurav Kumar, @cyberhavik</title>
   <defs>
-    <linearGradient id="background">
-      <stop stop-color="#0e131c"/>
-      <stop offset="1" stop-color="#151e2f"/>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101c27"/>
+      <stop offset=".46" stop-color="#070e15"/>
+      <stop offset="1" stop-color="#102639"/>
     </linearGradient>
-    <pattern id="hexagons" width="48" height="83.14" patternUnits="userSpaceOnUse" x="5" y="-12">
-      <path d="M24 0 48 13.86v27.71L24 55.43 0 41.57V13.86Z M24 83.14V55.43" fill="none" stroke="#559aff" stroke-opacity=".28"/>
+    <linearGradient id="accent">
+      <stop stop-color="#71ffb9"/>
+      <stop offset="1" stop-color="#54d7ff"/>
+    </linearGradient>
+    <linearGradient id="sweep" x2="0" y2="1">
+      <stop stop-color="#5cd7ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#5cd7ff" stop-opacity=".17"/>
+    </linearGradient>
+    <pattern id="hexagons" width="48" height="83.14" patternUnits="userSpaceOnUse">
+      <path d="M24 0 48 13.86v27.71L24 55.43 0 41.57V13.86Z M24 83.14V55.43" fill="none" stroke="#61bbf3" stroke-opacity=".26"/>
     </pattern>
-    <linearGradient id="fade">
-      <stop stop-color="#000"/>
-      <stop offset=".42" stop-color="#000"/>
+    <radialGradient id="grid-fade" r=".59">
+      <stop stop-color="#151515"/>
       <stop offset="1" stop-color="#fff"/>
-    </linearGradient>
-    <mask id="fade-hexagons">
-      <rect width="900" height="184" fill="url(#fade)"/>
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="900" height="232" fill="url(#grid-fade)"/>
     </mask>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="898" height="230" rx="13"/>
+    </clipPath>
+    <style>
+      .scan { animation: sweep 13s linear infinite; }
+      @keyframes sweep { from { transform: translateY(-30px); } to { transform: translateY(250px); } }
+      @media (prefers-reduced-motion: reduce) { .scan { display: none; } }
+    </style>
   </defs>
-  <rect x=".5" y=".5" width="899" height="183" rx="17" fill="url(#background)" stroke="#33415b"/>
-  <rect x="1" y="1" width="898" height="182" rx="16" fill="url(#hexagons)" mask="url(#fade-hexagons)"/>
-  <path d="M49 54v76" stroke="#559aff" stroke-width="4" stroke-linecap="round"/>
-  <text x="72" y="97" fill="#f5f7fc" font-family="system-ui, DejaVu Sans, sans-serif" font-weight="700" font-size="49">Saurav Kumar</text>
-  <text x="74" y="132" fill="#8cbaff" font-family="monospace" font-size="23">@cyberhavik</text>
+
+  <rect x=".5" y=".5" width="899" height="231" rx="14" fill="url(#background)" stroke="#395264"/>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="232" fill="url(#hexagons)" mask="url(#grid-mask)"/>
+    <path d="M0 53h87l18 18h54m741 107h-87l-18-18h-54M0 188h111l23-23h42m724-121H789l-23 23h-42" fill="none" stroke="#59cee8" stroke-opacity=".42"/>
+    <g fill="#7af4ce">
+      <circle cx="161" cy="71" r="3"/><circle cx="176" cy="165" r="3"/>
+      <circle cx="739" cy="160" r="3"/><circle cx="724" cy="67" r="3"/>
+    </g>
+    <g class="scan">
+      <rect width="900" height="30" fill="url(#sweep)"/>
+      <path d="M0 30h900" stroke="#72eafa" stroke-opacity=".25"/>
+    </g>
+    <path d="M16 38V17h34m800 0h34v21M16 194v21h34m800 0h34v-21" fill="none" stroke="url(#accent)" stroke-width="2"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="450" y="66" fill="#93eacb" font-family="DejaVu Sans Mono, monospace" font-size="21" letter-spacing="1">@cyberhavik</text>
+    <text x="450" y="125" fill="url(#accent)" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="55" letter-spacing="2">SAURAV KUMAR</text>
+    <path d="M360 145h180" stroke="#73e9d7" stroke-opacity=".6"/>
+    <text x="450" y="183" fill="#d6e6ef" font-family="DejaVu Sans Mono, monospace" font-size="19">Linux tools · Full-stack development · Security</text>
+  </g>
 </svg>
