@@ -2,14 +2,13 @@
 
 I’m a BCA student building Linux desktop tools, developer utilities, and security projects.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-112132?style=flat-square&logo=firefox&logoColor=70FFB9)](https://astro-saurav.xyz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-112132?style=flat-square&logoColor=70FFB9)](https://www.linkedin.com/in/saurav-kumar-astro)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-112132?style=flat-square&logo=ieee&logoColor=54D7FF)](https://ieeexplore.ieee.org/document/11386307)
 
 ## ⚡ Featured projects
 
-- **Universal Linux App Installer** — A native C and GTK app that brings drag-and-drop installation for several Linux package formats into one window. [Source and downloads](https://github.com/cyberhavik/universal-linux-app-installer/releases/latest)
-- **HavikShell** — A terminal setup kit for Bash, Zsh, and Ptyxis with fuzzy command search and a portable installer. [Source and downloads](https://github.com/cyberhavik/HavikShell/releases/latest)
+- **Universal Linux App Installer** — A native C and GTK app that brings drag-and-drop installation for several Linux package formats into one window. [![Latest universal-linux-app-installer release](https://img.shields.io/github/v/release/cyberhavik/universal-linux-app-installer?style=flat-square&label=latest&color=23805b)](https://github.com/cyberhavik/universal-linux-app-installer/releases/latest)
+- **HavikShell** — A terminal setup kit for Bash, Zsh, and Ptyxis with fuzzy command search and a portable installer. [![Latest HavikShell release](https://img.shields.io/github/v/release/cyberhavik/HavikShell?style=flat-square&label=latest&color=126c9a)](https://github.com/cyberhavik/HavikShell/releases/latest)
 - **SMEH News** — A full-stack news CMS with an editorial dashboard, role-based access, and audit logging. [Repository](https://github.com/cyberhavik/SMEH_NEWS)
 
 **Tools I work with:** C, Python, Bash, TypeScript, React, GTK, and Docker.

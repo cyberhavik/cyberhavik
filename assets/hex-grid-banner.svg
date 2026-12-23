@@ -30,7 +30,10 @@
     <style>
       .scan { animation: sweep 13s linear infinite; }
       @keyframes sweep { from { transform: translateY(-30px); } to { transform: translateY(250px); } }
-      @media (prefers-reduced-motion: reduce) { .scan { display: none; } }
+      .signal { animation: travel 9s linear infinite; }
+      .signal-right { animation-delay: -4s; }
+      @keyframes travel { from { stroke-dashoffset: 156; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .scan, .signal { display: none; } }
     </style>
   </defs>
 
@@ -38,6 +41,10 @@
   <g clip-path="url(#frame)">
     <rect width="900" height="232" fill="url(#hexagons)" mask="url(#grid-mask)"/>
     <path d="M0 53h87l18 18h54m741 107h-87l-18-18h-54M0 188h111l23-23h42m724-121H789l-23 23h-42" fill="none" stroke="#59cee8" stroke-opacity=".42"/>
+    <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" stroke-dasharray="17 139">
+      <path class="signal" d="M0 53h87l18 18h54"/>
+      <path class="signal signal-right" d="M900 178h-87l-18-18h-54"/>
+    </g>
     <g fill="#7af4ce">
       <circle cx="161" cy="71" r="3"/><circle cx="176" cy="165" r="3"/>
       <circle cx="739" cy="160" r="3"/><circle cx="724" cy="67" r="3"/>
