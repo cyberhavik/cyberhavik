@@ -2,7 +2,7 @@
 
 ## 👋 About me
 
-I’m **Saurav Kumar**, a BCA student who builds Linux tools and full-stack apps with an interest in application security. I like making everyday developer workflows easier, from setting up a terminal to installing software across Linux distributions.
+I’m **Saurav Kumar**, a BCA graduate who builds Linux tools and full-stack apps with an interest in application security. I like making everyday developer workflows easier, from setting up a terminal to installing software across Linux distributions.
 
 I also help organize application security meetups and workshops with **DCG Gurugram**.
 
